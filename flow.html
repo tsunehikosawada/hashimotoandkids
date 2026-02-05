@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1日の流れ | こども発達らぼ＆kids橋本</title>
+    <meta name="description" content="こども発達らぼ＆kids橋本での1日の過ごし方（タイムスケジュール）をご紹介します。来所から運動療育、個別支援、おやつ、帰りの会まで。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 600px;
+            margin: 0 auto;
+            border-left: 3px solid var(--primary-color);
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -39px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            border: 2px solid white;
+        }
+
+        .timeline-time {
+            font-weight: 700;
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .timeline-content {
+            background-color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="こども発達らぼ＆kids橋本">
+            </a>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                ☰
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">ホーム</a>
+                <a href="support.html" class="nav-link">支援内容</a>
+                <a href="flow.html" class="nav-link active">1日の流れ</a>
+                <a href="staff.html" class="nav-link">スタッフ紹介</a>
+                <a href="faq.html" class="nav-link">よくある質問</a>
+                <a href="https://forms.gle/t7WmYMzFekxsFdSf7" class="nav-link btn"
+                    style="color: white; padding: 8px 20px; font-size: 0.9rem;" target="_blank"
+                    rel="noopener noreferrer">お問い合わせ・相談</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: var(--primary-color); padding: 40px 0; color: white; text-align: center;">
+        <div class="container">
+            <h1 style="margin: 0; color: white;">1日の流れ</h1>
+            <p style="margin-top: 10px; opacity: 0.9;">事業所での過ごし方の例をご紹介します</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-time">10:00</div>
+                    <div class="timeline-content">
+                        <strong>来所（送迎）・身支度</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">到着したら、荷物を整理して準備をします。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">10:15</div>
+                    <div class="timeline-content">
+                        <strong>小集団活動（＋自由遊び）</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">お友達と一緒に遊んだり、簡単なゲームなどの集団活動を行います。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">11:00</div>
+                    <div class="timeline-content">
+                        <strong>運動療育</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">体を動かして機能向上を目指すプログラムです。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">12:00</div>
+                    <div class="timeline-content">
+                        <strong>昼食</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">持参のお弁当を食べます。必要に応じて食事の支援も行います。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">13:00</div>
+                    <div class="timeline-content">
+                        <strong>午後の活動</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">制作活動、絵本の読み聞かせ、休憩など、日によって活動内容は様々です。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">14:00</div>
+                    <div class="timeline-content">
+                        <strong>個別支援</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">一人ひとりの課題に合わせた個別の学習やトレーニングを行います。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">15:00</div>
+                    <div class="timeline-content">
+                        <strong>おやつ</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">施設提供のおやつを食べます（別途おやつ代あり）。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">15:30</div>
+                    <div class="timeline-content">
+                        <strong>帰りの準備</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">忘れ物がないか確認して準備します。</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">16:00</div>
+                    <div class="timeline-content">
+                        <strong>送迎・降所</strong>
+                        <p style="font-size: 0.9rem; margin-bottom: 0;">車でご自宅までお送りします。</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="text-center" style="margin-top: 40px; color: var(--text-light); font-size: 0.9rem;">
+                ※ 内容はお子さまの状況により調整します。<br>
+                ※ 上記は一例です。日によってプログラムが変更になる場合があります。
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>こども発達らぼ＆kids橋本</h3>
+                    <p>神奈川県相模原市緑区橋本5-19-3<br>
+                        TEL: 042-816-3228</p>
+                </div>
+                <div class="footer-section">
+                    <h3>メニュー</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="support.html">支援内容</a></li>
+                        <li><a href="flow.html">1日の流れ</a></li>
+                        <li><a href="staff.html">スタッフ紹介</a></li>
+                        <li><a href="faq.html">よくある質問</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 こども発達らぼ＆kids橋本 All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
